@@ -1,0 +1,6 @@
+{
+  "name": "INFINITY AI STUDIO",
+  "description": "Hollywood-grade cinematic AI creation engine by KNOCKSSTUDiOS",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
